@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascading Style Sheet</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Font Awesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <h1>Cascading Style Sheet (CSS)</h1>
+    <p>
+        Cascading Style Sheets (CSS) is a stylesheet language used to describe the presentation of a document written in HTML or XML. CSS defines how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+        <h1 style="color: saddlebrown;">This is Inline Styling</h1>
+
+        <p> Well there are three kinds of Styles in CSS. The first one is Inline Styling, in which we aplly style directly to the HTML elements using the style attributes. And the second one is Internal Styling in which the style are placed within the style tags in the HTML head section. And the last one is External Styling in which we stores styles in a separate .css file, linked to HTML. </p>
+        
+
+        <!--This is a comment in HTML-->
+
+        <div id="first_selector">
+            This is an example of ID Selector.
+           
+           <div id="second_selector">
+            This is another example of ID Selector. Lorem 300 ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est. </div>
+            </div>
+        
+
+        <div class="Class_Selector">
+            Id is used to identify a single element, whereas class can be used to identify multiple elements.
+        </div>
+
+        <p>We can use Group Selectors to apply effects on multiple elements simultaneously.
+            For this we can use comma (,) to separate the different elements. Like h1,h2,h3... etc.
+        </p>
+        <hr>
+
+       <p>Here we leanrned about the different uses of background color in CSS.</p> 
+
+<!--Color System (Alpha Channel): -->
+<div id="Ayush_Raj">Ayush_Raj</div>
+<div id="Sona">Ayush_Raj</div>
+<div id="Ashwini">Ayush_Raj</div>
+<div id="Akash">Ayush_Raj</div>
+
+<!--Height and Width Properties:-->
+<div class="boxes-container">
+<div id="Box1" class="Box">Box1</div>
+<div id="Box2" class="Box">Box2</div>
+<div id="Box3" class="Box">Box3</div>
+</div>
+
+<!--Text Decoration Property.
+We can also style this property in three designs like: Dashed, Double, Solid and Wavey.-->
+<p id="Text"> Learning CSS is fun!</p>
+<a id="Link" href="https://images3.alphacoders.com/105/thumb-1920-1050135.jpg">Do you BLEED...?</a>
+
+<!--Text Transformation Property.
+We can transform our text by using this property in UPPERCASE, lowercase, and Capitalize.-->
+
+<!--Font Family-->
+<p class="Font-family">I'm Batman.</p>
+<link href="https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap" rel="stylesheet">
+<hr>
+
+<!--Font-Icon-->
+<div id="Font-Icon">
+    <div class="icon-col left">
+        <i class="fa fa-home"></i>
+        <div class="icon-label">Home</div>
+    </div>
+    <div class="icon-col center">
+        <i class="fa fa-search"></i>
+        <div class="icon-label">Search</div>
+    </div>
+    <div class="icon-col right">
+        <i class="fa fa-cog"></i>
+        <div class="icon-label">Settings</div>
+    </div>
+</div>
+
+<!--Border-Radius property-->
+<div class="radius-container">
+    <div id="First" class="border-radius">First</div>
+    <div id="Second" class="border-radius">Second</div>
+</div>
+
+<!--Position Property-->
+
+<div id="Box-A" class="Box0">Statics</div>
+<div id="Box-B" class="Box0">Relative</div>
+<div id="Box-C"class="Box0">Absolute</div>
+<div id="Box-D" class="Box0">Fixed</div>
+
+<!--Position Property (Z-Index)-->
+<div class="Index-Container">
+    <div class="Index1">Index1</div>
+    <div class="Index2">Index2</div>
+</div>
+
+<!--Float Property-->
+<div class="Float_Container">
+    <div id="Float1"></div>
+    <div id="Float2"></div>
+</div>
+
+<!--Flex Container Properties
+1- Justify-Content
+   a- flex-start
+   b- flex-end
+   c- center
+   d- space-between
+   e- space-around
+   f- space-evenly
+2- FLex Wrap
+   a- nowrap
+   b- wrap
+   c- wrap-reverse
+3- Align Items
+   a- stretch
+   b- flex-start
+   c- flex-end
+   d- center
+   e- baseline
+4- Align Content
+   a- stretch
+   b- flex-start
+   c- flex-end
+   d- center
+   e- space-between
+   f- space-around
+-->
+   
+<!--Flex Item Properties
+1- Align-Self
+   a- auto
+   b- stretch
+   c- flex-start
+   d- flex-end
+   e- center
+   f- baseline
+2- Flex Shrink
+    a- number value (default is 1)
+3- Flex Grow
+    a- number value (default is 0)
+4- Order
+    a- number value (default is 0) 
+-->
+
+<!--Grid Layout-->
+<div id="Grid_Container">
+    <div class="item1">Grid 1</div>
+    <div class="item2">Grid 2</div>
+    <div class="item3">Grid 3</div>
+    <div class="item4">Grid 4</div>
+    <div class="item5">Grid 5</div>
+    <div class="item6">Grid 6</div>
+
+</div>
+
+<!--Media Queries-->
+<div id="media_box">Media Queries</div>
+
+<br>
+<br>
+
+<!--Pseudo Classes-->
+<a id="pseudo_button" href="https://wallpapers.com/images/hd/minimalist-4k-call-of-duty-ghost-pmk61whx1j7kjhve.jpg">GHOST!</a>
+
+<br>
+<br>
+<br>
+
+
+
+<!--CSS Transform-->
+<div class="Transform">
+    <div id="rotate1">Rotate</div>
+    <div id="rotate2">Rotate X</div>
+    <div id="rotate3">Rotate Y</div>
+    <div id="scale1">Scale</div>
+    <div id="scale2">Scale X</div>
+    <div id="scale3">Scale Y</div>
+    <div id="translate1">Translate</div>
+    <div id="translate2">Translate XY</div>
+    <div id="translate3">Translate X</div>
+    <div id="translate4">Translate Y</div>
+    <div id="skew1">Skew 1</div>
+    <div id="skew2">Skew 2</div>
+</div>
+
+<!--Animations-->
+<div id="animation_box">Animating...</div>
+
+
+
+
+<!--CSS COMPLETED-->
+
+</body>
+</html>

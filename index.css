@@ -1,0 +1,688 @@
+body {
+        background-color: black;
+        background-image: url(https://wallpapercave.com/wp/wp10671791.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+
+    h1 {
+        color: violet;
+        text-align: center;
+        font-size: 50px;
+    }
+    p {
+        font-family: Arial, sans-serif;
+        font-size: 20px;
+        line-height: 1.5;
+     color: yellowgreen;
+        margin: 20px;
+    }
+
+/*
+*{
+    color: whiteyellow;
+}
+
+This is Universal Selector Comment.
+*/
+
+    /*This is a comment in CSS*/
+
+/*This is an ID selector. Syntax (#).*/
+    #first_selector {
+        color: darkmagenta;
+        font-size: 20px;
+        border: 2px maroon solid;
+        padding: 10px;
+        margin: 20px;
+    }
+
+    #second_selector {
+        color: darkmagenta;
+        font-size: 18px;
+        border: 2px deepskyblue solid;
+        padding: 10px;
+        margin: 20px;
+    }
+
+    /*This is a class selector. Syntax (.).*/
+    .Class_Selector {
+        color: darkmagenta;
+        font-size: 18px;
+        border: 2px maroon solid;
+        padding: 10px;
+        margin: 20px;
+    }
+
+    hr {
+        border: 2px dotted yellow;
+    }
+
+    /*This is background color of text or paragraph.*/
+.Class_Selector {
+    background-color: yellow;
+}
+
+#first_selector {
+    background-color: lightcoral;
+}
+#second_selector {
+    background-color: lightblue;
+}
+
+/*Color System (ALpha Channel).*/
+#Ayush_Raj {
+    color: rgba(255, 0, 0, 0.4); /*Red with 50% opacity*/
+    background-color: lightgray;
+    margin-right: 1200px;
+    font-size: medium;
+}
+#Sona {
+    color: rgba(255, 0, 0, 0.6); /*Red with 50% opacity*/
+    background-color: lightgray;
+    margin-right: 1200px;
+    font-size: medium;
+}
+#Ashwini {
+    color: rgba(255, 0, 0, 0.8); /*Red with 50% opacity*/
+    background-color: lightgray;
+    margin-right: 1200px;
+    font-size: medium;
+}  
+#Akash {
+    color: rgba(255, 0, 0, 1); /*Red with 50% opacity*/
+    background-color: lightgray;
+    margin-right: 1200px;
+    font-size: medium; 
+    
+}
+
+/*Height and Width Properties.*/
+.boxes-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.Box {
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    border: 2px dashed green;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    line-height: 100px; /*Vertically center the text*/
+}
+#Box1 {
+    width: 300px;
+    height: 120px;
+    background-color: lightcoral;
+    border: 2px dashed red;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    line-height: 150px; /*Vertically center the text*/
+}
+#Box2 {
+    width: 250px;
+    height: 80px;
+    background-color: lightblue;
+    border: 2px dashed blue;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    line-height: 80px; /*Vertically center the text*/
+}
+#Box3 {
+    width: 300px;
+    height: 120px;
+    background-color: lightgoldenrodyellow;
+    border: 2px dashed rgb(219, 163, 21);
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    line-height: 120px; /*Vertically center the text*/
+}
+
+/*Text Decoration Property*/
+#Text {
+    font-size: 24px;
+    color: orange;
+    text-decoration: underline wavy goldenrod;
+}
+#Link {
+    font-size: 20px;
+    color: cyan;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/*Text Transformation Property
+text-transform: none;
+*/
+
+/*Font Family*/
+.Font-family {
+    font-family: Sixtyfour, sans-serif;
+}
+
+/*Font-Icon*/
+#Font-Icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-size: 24px;
+    color: lightsteelblue;
+    margin: 40px 0;
+}
+
+.icon-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+}
+.icon-col.left {
+    align-items: flex-start;
+}
+.icon-col.center {
+    align-items: center;
+}
+.icon-col.right {
+    align-items: flex-end;
+}
+.icon-col i {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+.icon-label {
+    font-size: 20px;
+    color: #fff;
+    margin-top: 4px;
+    text-align: center;
+}
+
+/*Border-Radius Property*/
+.radius-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /*wrap on small viewports*/
+    margin: 20px 0;
+}
+.border-radius {
+    width: 200px;
+    height: 100px;
+    background-color: lightseagreen;
+    border: 2px solid teal;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    line-height: 100px; /*Vertically center the text*/
+    border-radius: 25px; /*Rounded corners*/
+}
+#First {
+    border-top-left-radius: 50px; /*Only top-left corner rounded*/
+}
+#Second {
+    border-bottom-right-radius: 50px; /*Only bottom-right corner rounded*/
+}
+
+/*Position Property*/
+.Box0{
+    height: 100px;
+    width: 100px;
+    background-color: lightpink;
+    text-align: center;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    line-height: 100px;
+}
+#Box-A{
+    position: static;
+}
+#Box-B{
+    position: relative;
+    top: 30px;
+    left: 150px;
+}
+#Box-C{
+    position: absolute;
+    top: 120rem;
+}
+/*#Box-D{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+    We can uncomment this code to see the fixed position effect.*/
+
+    /*Position Property (Z-Index)*/
+    .Index-Container {
+        height: 200px;
+        width: 400px;
+        border: 2px dotted lightgoldenrodyellow;
+        margin: 20px auto;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+    .Index1 {
+        height: 150px;
+        width: 150px;
+        left: 60px;
+        bottom: 40px;
+        background-color: lightcoral;
+        border: 2px solid red;
+        z-index: 1; /*Lower z-index*/
+        text-align: center;
+        line-height: 150px;
+        position: absolute;
+    }
+    .Index2 {
+        height: 150px;
+        width: 150px;
+        top: 40px;
+        right: 70px;
+        background-color: lightblue;
+        border: 2px solid blue;
+        z-index: 2; /*Higher z-index*/
+        text-align: center;
+        line-height: 150px;
+        position: absolute;
+    }
+
+    /*Float Property*/
+    .Float_Container {
+        width: 500px;
+        height: 155px;
+        border: 2px dotted lightgreen;
+        margin: 20px auto;
+        position: relative;
+        padding: 10px;
+    }
+    #Float1 {
+        width: 200px;
+        height: 150px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        float: left;
+    }
+    #Float2 {
+        width: 200px;
+        height: 150px;
+        background-color: lightgoldenrodyellow;
+        border: 2px solid goldenrod;
+        float: right;
+    }
+
+    /*Grid Layout*/
+    #Grid_Container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        width: 600px;
+        margin: 20px auto;
+        border: 2px dotted lightpink;
+        padding: 10px;
+    }
+    .item1{
+        background-color: lightcoral;
+        border: 2px solid red;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+    }
+    .item2{
+        background-color: lightblue;
+        border: 2px solid blue;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+    }
+    .item3{
+        background-color: lightgreen;
+        border: 2px solid green;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+    }
+    .item4{
+        background-color: lightgoldenrodyellow;
+        border: 2px solid goldenrod;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+    }
+    .item5{
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+    }
+    .item6{
+        background-color: lightpink;
+        border: 2px solid deeppink;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+    }
+
+    /*Media Queries*/
+    #media_box {
+        width: 100px;
+        height: 100px;
+        background-color: lightgray;
+        border: 2px solid black;
+        text-align: justify;
+        line-height: 100px;
+    }
+    @media screen and (min-width: 400px) and (max-width: 599px) {
+        #media_box {
+            background-color: darkgoldenrod;
+ 
+        }
+        
+    }
+    @media screen and (min-width: 600px) {
+        #media_box {
+            background-color: darkmagenta;
+        }
+        
+    }
+
+    /*Pseudo Classes*/
+    #pseudo_button {
+        display: inline-block;
+        height: 40px;
+        width: 120px;
+        padding: 10px 15px;
+        font-size: 18px;
+        background-color: lightblue;
+        border: 2px solid blue;
+        border-radius: 10px;
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+        line-height: 40px;
+        transition: all 0.3s ease;
+    }
+    #pseudo_button:hover {
+        height: 50px;
+        width: 140px;
+        background-color: deepskyblue;
+        color: white;
+        border-color: navy;
+        line-height: 50px;
+    }
+   /* #pseudo_button:visited {
+        color: black;
+    }*/     
+    #pseudo_button:active {
+        height: 50px;
+        width: 140px;
+        background-color: darkblue;
+        color: lightgray;
+        border-color: black;
+        line-height: 50px;
+    }
+
+    /*CSS Tramnsform*/
+    .Transform{
+        background-color: lightcoral;
+        border: 2px solid red;
+        border-radius: 10px;
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        justify-content: space-around;
+    }
+    #rotate1{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+         #rotate1:hover {
+            background-color: coral;
+            transform: rotate(45deg);
+        }
+    #rotate2{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+         #rotate2:hover {
+            background-color: coral;
+            transform: rotateX(45deg);
+        }
+    #rotate3{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+         #rotate3:hover {
+            background-color: coral;
+            transform: rotateY(45deg);
+    }    
+    #scale1{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+         #scale1:hover {
+            background-color: coral;
+            transform: scale(1.2);
+        }
+    #scale2{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+         #scale2:hover {
+            background-color: coral;
+            transform: scaleX(1.5);
+        }   
+    #scale3{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+         #scale3:hover {
+            background-color: coral;
+            transform: scaleY(1.5);
+        }
+    #translate1{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+            #translate1:hover {
+                background-color: coral;
+                transform: translate(30px);
+            }
+    #translate2{    
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+            #translate2:hover {
+                background-color: coral;
+                transform: translate(30px, 40px);
+            }
+    #translate3{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+            #translate3:hover {
+                background-color: coral;
+                transform: translateX(40px);
+            }
+    #translate4{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+            #translate4:hover {
+                background-color: coral;
+                transform: translateY(40px);
+            }
+    #skew1{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+            #skew1:hover {
+                background-color: coral;
+                transform: skew(20deg, 10deg);
+            }
+    #skew2{
+        width: 100px;
+        height: 80px;
+        margin: 20px;
+        text-align: center;
+        line-height: 80px;
+        background-color: lightseagreen;
+        border: 2px solid teal;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 10px;
+        transition: transform 0.3s ease;
+    }
+            #skew2:hover {
+                background-color: coral;
+                transform: skewX(20deg);
+            }
+
+/*Animations*/
+#animation_box {
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    text-align: center;
+    line-height: 100px;
+    background-color: lightgreen;
+    border: 2px solid green;
+    margin: 20px auto;
+    animation-name: moveAndColorChange;
+    animation-duration: 4s;
+    animation-delay: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+    /*animation: moveAndColorChange 4s ease-in-out 1s infinite alternate*/
+}
+@keyframes moveAndColorChange {
+    0% {
+        transform: translateX(0);
+        background-color: lightgreen;
+    }
+    50% {
+        transform: translateX(87vw);
+        background-color: orange;
+    }
+    100% {
+        transform: translateX(0);
+        background-color: palevioletred;
+    }
+}
+
+/*CSS COMPLETED*/
